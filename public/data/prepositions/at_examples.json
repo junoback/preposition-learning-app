@@ -248,6 +248,246 @@
         "by": "錯誤：by length 無意義"
       },
       "category": "expression"
+    },
+    {
+      "id": "at_016",
+      "sentence": "We are now ___ a crossroads in our product strategy.",
+      "answer": "at",
+      "explanation": "at a crossroads 表示處於關鍵抉擇點",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in a crossroads 不正確",
+        "on": "錯誤：on a crossroads 不自然",
+        "with": "錯誤：with a crossroads 無意義",
+        "for": "錯誤：for a crossroads 無意義",
+        "by": "錯誤：by a crossroads 表示在附近，語義不同"
+      },
+      "category": "state"
+    },
+    {
+      "id": "at_017",
+      "sentence": "Please be ___ your desk when the video call starts.",
+      "answer": "at",
+      "explanation": "at your desk 表示在座位/工作位置",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in your desk 表示在桌子裡",
+        "on": "錯誤：on your desk 表示在桌面上",
+        "with": "錯誤：with your desk 無意義",
+        "for": "錯誤：for your desk 無意義",
+        "by": "錯誤：by your desk 表示在旁邊"
+      },
+      "category": "location"
+    },
+    {
+      "id": "at_018",
+      "sentence": "He’s not great ___ handling last-minute changes.",
+      "answer": "at",
+      "explanation": "表示處理事情的能力，用at",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in handling changes 語感不如at自然",
+        "on": "錯誤：on handling changes 不正確",
+        "with": "錯誤：with handling changes 無意義",
+        "for": "錯誤：for handling changes 無意義",
+        "by": "錯誤：by handling changes 表方式，不是能力"
+      },
+      "category": "skill_level"
+    },
+    {
+      "id": "at_019",
+      "sentence": "She arrived ___ the airport just in time for her flight.",
+      "answer": "at",
+      "explanation": "at the airport 表示在機場這個具體地點",
+      "difficulty": "beginner",
+      "scenario": "customer_communication",
+      "alternatives": {
+        "in": "錯誤：in the airport 表示在機場內，不是到達",
+        "on": "錯誤：on the airport 不正確",
+        "with": "錯誤：with the airport 無意義",
+        "for": "錯誤：for the airport 表示目的地",
+        "by": "錯誤：by the airport 表示在機場附近"
+      },
+      "category": "location"
+    },
+    {
+      "id": "at_020",
+      "sentence": "Our team will be ___ full capacity next week.",
+      "answer": "at",
+      "explanation": "at full capacity 表示達到最大產能",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in full capacity 不正確",
+        "on": "錯誤：on full capacity 不自然",
+        "with": "錯誤：with full capacity 無意義",
+        "for": "錯誤：for full capacity 無意義",
+        "by": "錯誤：by full capacity 無意義"
+      },
+      "category": "state"
+    },
+    {
+      "id": "at_021",
+      "sentence": "He smiled ___ my suggestion and nodded.",
+      "answer": "at",
+      "explanation": "smile at 表示對某事或某人微笑",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：smile in 不正確",
+        "on": "錯誤：smile on 表示贊助或支持，不同用法",
+        "with": "錯誤：smile with 無意義",
+        "for": "錯誤：smile for 表示為了某人而笑，語義不同",
+        "by": "錯誤：smile by 無意義"
+      },
+      "category": "action"
+    },
+    {
+      "id": "at_022",
+      "sentence": "She was shocked ___ how quickly the deal closed.",
+      "answer": "at",
+      "explanation": "shocked at 表示對某事驚訝或震驚",
+      "difficulty": "intermediate",
+      "scenario": "customer_communication",
+      "alternatives": {
+        "in": "錯誤：shocked in 不正確",
+        "on": "錯誤：shocked on 不正確",
+        "with": "錯誤：shocked with 無意義",
+        "for": "錯誤：shocked for 無意義",
+        "by": "錯誤：shocked by 表示由...造成，語感不同"
+      },
+      "category": "emotion"
+    },
+    {
+      "id": "at_023",
+      "sentence": "We are looking ___ ways to reduce production costs.",
+      "answer": "at",
+      "explanation": "look at 表示考慮或研究",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：look in 表示往內看",
+        "on": "錯誤：look on 表示旁觀",
+        "with": "錯誤：look with 無意義",
+        "for": "錯誤：look for 表示尋找，不是研究",
+        "by": "錯誤：look by 無意義"
+      },
+      "category": "action"
+    },
+    {
+      "id": "at_024",
+      "sentence": "He pointed ___ the chart to explain the results.",
+      "answer": "at",
+      "explanation": "point at 表示指向某物",
+      "difficulty": "beginner",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：point in 不正確",
+        "on": "錯誤：point on 不正確",
+        "with": "錯誤：point with 無意義",
+        "for": "錯誤：point for 無意義",
+        "by": "錯誤：point by 無意義"
+      },
+      "category": "action"
+    },
+    {
+      "id": "at_025",
+      "sentence": "We met ___ a café near the client’s office.",
+      "answer": "at",
+      "explanation": "at a café 表示在特定地點",
+      "difficulty": "beginner",
+      "scenario": "customer_communication",
+      "alternatives": {
+        "in": "錯誤：in a café 表示在咖啡館內，但此處強調會面地點",
+        "on": "錯誤：on a café 不正確",
+        "with": "錯誤：with a café 無意義",
+        "for": "錯誤：for a café 無意義",
+        "by": "錯誤：by a café 表示在咖啡館附近"
+      },
+      "category": "location"
+    },
+    {
+      "id": "at_026",
+      "sentence": "She laughed ___ his unexpected joke.",
+      "answer": "at",
+      "explanation": "laugh at 表示因某事發笑",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：laugh in 不正確",
+        "on": "錯誤：laugh on 不正確",
+        "with": "錯誤：laugh with 表示一起笑，語義不同",
+        "for": "錯誤：laugh for 無意義",
+        "by": "錯誤：laugh by 無意義"
+      },
+      "category": "emotion"
+    },
+    {
+      "id": "at_027",
+      "sentence": "The manager is good ___ resolving team conflicts.",
+      "answer": "at",
+      "explanation": "good at + 動名詞 表示擅長",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：good in resolving 不自然",
+        "on": "錯誤：good on resolving 不正確",
+        "with": "錯誤：good with resolving 不自然",
+        "for": "錯誤：good for resolving 無意義",
+        "by": "錯誤：good by resolving 表方式，語意不同"
+      },
+      "category": "skill_level"
+    },
+    {
+      "id": "at_028",
+      "sentence": "Please check in ___ the front desk upon arrival.",
+      "answer": "at",
+      "explanation": "at the front desk 表示具體地點",
+      "difficulty": "beginner",
+      "scenario": "customer_communication",
+      "alternatives": {
+        "in": "錯誤：in the front desk 表示在桌子裡",
+        "on": "錯誤：on the front desk 表示在桌面上",
+        "with": "錯誤：with the front desk 無意義",
+        "for": "錯誤：for the front desk 無意義",
+        "by": "錯誤：by the front desk 表示在旁邊"
+      },
+      "category": "location"
+    },
+    {
+      "id": "at_029",
+      "sentence": "He’s not very quick ___ responding to urgent emails.",
+      "answer": "at",
+      "explanation": "quick at + 動名詞 表示在某技能上速度快",
+      "difficulty": "intermediate",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：quick in responding 不自然",
+        "on": "錯誤：quick on responding 不正確",
+        "with": "錯誤：quick with responding 不自然",
+        "for": "錯誤：quick for responding 無意義",
+        "by": "錯誤：quick by responding 無意義"
+      },
+      "category": "skill_level"
+    },
+    {
+      "id": "at_030",
+      "sentence": "We’re now ___ the final review phase of the project.",
+      "answer": "at",
+      "explanation": "at the final phase 表示處於特定階段",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in the final phase 表示在內部，語感不同",
+        "on": "錯誤：on the final phase 不正確",
+        "with": "錯誤：with the final phase 無意義",
+        "for": "錯誤：for the final phase 無意義",
+        "by": "錯誤：by the final phase 無意義"
+      },
+      "category": "state"
     }
   ],
   "commonMistakes": [

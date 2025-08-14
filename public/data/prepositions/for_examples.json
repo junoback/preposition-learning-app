@@ -248,6 +248,246 @@
         "by": "錯誤：by表示方式"
       },
       "category": "purpose"
+    },
+    {
+      "id": "for_016",
+      "sentence": "She advocated strongly ___ more flexible work arrangements.",
+      "answer": "for",
+      "explanation": "'advocate for' 表示支持某事或主張",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於範圍",
+        "on": "錯誤：on用於依據或主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示工具或伴隨",
+        "by": "錯誤：by表示方式或執行者"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_017",
+      "sentence": "We set measurable goals ___ each department.",
+      "answer": "for",
+      "explanation": "'goals for' 表示目標的適用對象",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "on": "錯誤：on用於專案",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示合作",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "target"
+    },
+    {
+      "id": "for_018",
+      "sentence": "I have drafted a proposal ___ expanding our services into Asia.",
+      "answer": "for",
+      "explanation": "'proposal for' 表示計劃的目的或方向",
+      "difficulty": "intermediate",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不表示目的",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示合作",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_019",
+      "sentence": "We scheduled additional training sessions ___ the new hires.",
+      "answer": "for",
+      "explanation": "'sessions for' 表示安排給特定對象",
+      "difficulty": "intermediate",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：in用於範圍",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點或時間",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "target"
+    },
+    {
+      "id": "for_020",
+      "sentence": "The deadline ___ submitting your report is next Friday.",
+      "answer": "for",
+      "explanation": "'deadline for' 表示截止期限所針對的事",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示截止目的",
+        "on": "錯誤：on用於日期",
+        "at": "錯誤：at用於時間點",
+        "with": "錯誤：with表示條件",
+        "by": "錯誤：by表示截止時間本身"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_021",
+      "sentence": "He was commended ___ his outstanding contribution to the project.",
+      "answer": "for",
+      "explanation": "'commended for' 表示因某事受到讚揚",
+      "difficulty": "advanced",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in不表示原因",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示執行者"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_022",
+      "sentence": "We optimized the process ___ greater efficiency and cost savings.",
+      "answer": "for",
+      "explanation": "'optimize for' 表示為了某目的而改進",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不表示優化目標",
+        "on": "錯誤：on用於依據或主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示工具",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_023",
+      "sentence": "The consultant was hired ___ her expertise in supply chain management.",
+      "answer": "for",
+      "explanation": "'hired for' 表示因特定技能被聘用",
+      "difficulty": "advanced",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示執行者"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_024",
+      "sentence": "He substituted a phone call ___ an in-person meeting due to travel restrictions.",
+      "answer": "for",
+      "explanation": "'substitute A for B' 表示用A替代B",
+      "difficulty": "advanced",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in不表示替代",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_025",
+      "sentence": "This checklist is essential ___ ensuring product quality before shipment.",
+      "answer": "for",
+      "explanation": "'essential for' 表示對於某目的不可或缺",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不表示目的",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示工具",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_026",
+      "sentence": "She apologized ___ the delay in delivering the presentation materials.",
+      "answer": "for",
+      "explanation": "'apologize for' 表示為某事道歉",
+      "difficulty": "advanced",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：in不表示原因",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_027",
+      "sentence": "We are renowned ___ our commitment to customer satisfaction.",
+      "answer": "for",
+      "explanation": "'renowned for' 表示因某事聞名",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不表示原因",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示執行者"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_028",
+      "sentence": "They are lobbying ___ changes in the industry regulations.",
+      "answer": "for",
+      "explanation": "'lobby for' 表示遊說以達到特定目的",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示目的",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_029",
+      "sentence": "This award is given annually ___ excellence in design innovation.",
+      "answer": "for",
+      "explanation": "'award for' 表示頒獎原因",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不表示原因",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_030",
+      "sentence": "She has been advocating ___ environmental sustainability within the company.",
+      "answer": "for",
+      "explanation": "'advocate for' 表示積極支持某事",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不表示目的",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示工具",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
     }
   ],
   "commonMistakes": [

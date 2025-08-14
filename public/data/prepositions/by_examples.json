@@ -248,6 +248,246 @@
         "for": "錯誤：for用於目的或對象"
       },
       "category": "agent_doer"
+    },
+    {
+      "id": "by_016",
+      "sentence": "All documents must be signed ___ the legal department before release.",
+      "answer": "by",
+      "explanation": "by 用於被動語態中表示執行者。",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域或地點",
+        "on": "錯誤：on用於主題或表面",
+        "at": "錯誤：at用於具體地點或時間點",
+        "with": "錯誤：with用於工具或材料",
+        "for": "錯誤：for用於目的或對象"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_017",
+      "sentence": "We achieved the sales target ___ introducing a new marketing strategy.",
+      "answer": "by",
+      "explanation": "by + 動名詞，表示達成結果的方式或手段。",
+      "difficulty": "intermediate",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不直接表示方法",
+        "on": "錯誤：on不表示達成手段",
+        "at": "錯誤：at不表示方式",
+        "with": "錯誤：with表示使用工具，而非行動",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_018",
+      "sentence": "All team members must submit their feedback ___ Friday afternoon.",
+      "answer": "by",
+      "explanation": "by + 時間，表示不遲於該時間。",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in表示經過的時間長度",
+        "on": "錯誤：on表示具體日期，但不強調截止",
+        "at": "錯誤：at表示精確時間點，但不表示期限",
+        "with": "錯誤：with不表示時間",
+        "for": "錯誤：for表示持續時間或目的"
+      },
+      "category": "deadline"
+    },
+    {
+      "id": "by_019",
+      "sentence": "The final review will be handled ___ the project manager.",
+      "answer": "by",
+      "explanation": "by 表示誰負責處理該動作。",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域或地點",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於時間或地點",
+        "with": "錯誤：with用於工具或伴隨",
+        "for": "錯誤：for用於目的"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_020",
+      "sentence": "You can reduce stress ___ organizing your daily tasks more effectively.",
+      "answer": "by",
+      "explanation": "by + 動名詞，表示透過某方式達到結果。",
+      "difficulty": "intermediate",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in不表示方法",
+        "on": "錯誤：on不表示達成方式",
+        "at": "錯誤：at不表示方式",
+        "with": "錯誤：with表示工具",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_021",
+      "sentence": "The product launch will be announced ___ a press release.",
+      "answer": "by",
+      "explanation": "by + 媒介，表示傳遞資訊的方式。",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in用於範圍或領域",
+        "on": "錯誤：on用於平台",
+        "at": "錯誤：at用於地點或時間",
+        "with": "錯誤：with用於工具或伴隨",
+        "for": "錯誤：for用於目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_022",
+      "sentence": "All payments must be completed ___ the agreed-upon date.",
+      "answer": "by",
+      "explanation": "by 表示最後期限或截止時間。",
+      "difficulty": "advanced",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in表示持續時間",
+        "on": "錯誤：on表示日期但不表達截止概念",
+        "at": "錯誤：at表示精確時間點",
+        "with": "錯誤：with不表示時間",
+        "for": "錯誤：for表示持續時間或目的"
+      },
+      "category": "deadline"
+    },
+    {
+      "id": "by_023",
+      "sentence": "The initiative was supported ___ several key stakeholders.",
+      "answer": "by",
+      "explanation": "by 用於被動語態表示支持者或執行者。",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示動作執行者",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於時間或地點",
+        "with": "錯誤：with用於工具或陪伴",
+        "for": "錯誤：for用於目的"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_024",
+      "sentence": "We improved production speed ___ automating key processes.",
+      "answer": "by",
+      "explanation": "by + 動名詞，表示方法或手段。",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不表示方法",
+        "on": "錯誤：on不表示方式",
+        "at": "錯誤：at不表示手段",
+        "with": "錯誤：with表示工具",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_025",
+      "sentence": "The final approval must be given ___ the regional director.",
+      "answer": "by",
+      "explanation": "by 表示在被動語態中執行動作的人。",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示動作執行者",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with用於工具或材料",
+        "for": "錯誤：for用於目的"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_026",
+      "sentence": "The system performance was enhanced ___ upgrading the server hardware.",
+      "answer": "by",
+      "explanation": "by + 動名詞，表示透過某行動達成結果。",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不表示方法",
+        "on": "錯誤：on不表示手段",
+        "at": "錯誤：at不表示方式",
+        "with": "錯誤：with表示工具或伴隨",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_027",
+      "sentence": "The error rate was reduced ___ 12% after implementing new procedures.",
+      "answer": "by",
+      "explanation": "by 用於表示程度差異。",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示變化幅度",
+        "on": "錯誤：on不表示差異",
+        "at": "錯誤：at不表示數值變化",
+        "with": "錯誤：with不表示差異",
+        "for": "錯誤：for不表示變化量"
+      },
+      "category": "difference"
+    },
+    {
+      "id": "by_028",
+      "sentence": "The new safety regulations were enforced ___ the government agency.",
+      "answer": "by",
+      "explanation": "by 表示執行或實施該行動的機構。",
+      "difficulty": "advanced",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in不表示動作執行者",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with用於工具",
+        "for": "錯誤：for用於目的"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_029",
+      "sentence": "The issue was resolved ___ applying a software patch.",
+      "answer": "by",
+      "explanation": "by + 動名詞，表示透過方法解決問題。",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不表示方法",
+        "on": "錯誤：on不表示手段",
+        "at": "錯誤：at不表示方式",
+        "with": "錯誤：with表示工具",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_030",
+      "sentence": "The final report was compiled ___ the research department.",
+      "answer": "by",
+      "explanation": "by 表示在被動語態中負責該動作的單位。",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不表示動作執行者",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with用於工具或伴隨",
+        "for": "錯誤：for用於目的"
+      },
+      "category": "agent_doer"
     }
   ],
   "commonMistakes": [

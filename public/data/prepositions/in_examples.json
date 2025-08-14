@@ -248,6 +248,246 @@
         "by": "錯誤：by the forecast 表示方式"
       },
       "category": "communication"
+    },
+    {
+      "id": "in_016",
+      "sentence": "There has been a noticeable increase ___ customer satisfaction since the new policy.",
+      "answer": "in",
+      "explanation": "in 表示在某數值或指標上的增加",
+      "difficulty": "advanced",
+      "scenario": "client communication",
+      "alternatives": {
+        "on": "錯誤：on customer satisfaction 偏向討論主題",
+        "at": "錯誤：at customer satisfaction 不自然",
+        "with": "錯誤：with customer satisfaction 表示伴隨",
+        "for": "錯誤：for customer satisfaction 表示目的",
+        "by": "錯誤：by customer satisfaction 表示方式"
+      },
+      "category": "measurement"
+    },
+    {
+      "id": "in_017",
+      "sentence": "She plays a key role ___ shaping the company's long-term strategy.",
+      "answer": "in",
+      "explanation": "in 表示在某過程或行動中扮演角色",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "on": "錯誤：on shaping 偏向主題",
+        "at": "錯誤：at shaping 不自然",
+        "with": "錯誤：with shaping 表示伴隨",
+        "for": "錯誤：for shaping 表示目的",
+        "by": "錯誤：by shaping 表示方式"
+      },
+      "category": "role"
+    },
+    {
+      "id": "in_018",
+      "sentence": "The issue lies ___ the way the contract was interpreted.",
+      "answer": "in",
+      "explanation": "in 表示問題存在於某範圍或方面",
+      "difficulty": "advanced",
+      "scenario": "client communication",
+      "alternatives": {
+        "on": "錯誤：on the way 偏向表面或主題",
+        "at": "錯誤：at the way 不自然",
+        "with": "錯誤：with the way 表示伴隨",
+        "for": "錯誤：for the way 表示目的",
+        "by": "錯誤：by the way 是固定短語但非此意"
+      },
+      "category": "problem"
+    },
+    {
+      "id": "in_019",
+      "sentence": "We are confident ___ our ability to meet the deadline.",
+      "answer": "in",
+      "explanation": "'confident in' 表示對某能力有信心",
+      "difficulty": "beginner",
+      "scenario": "teamwork",
+      "alternatives": {
+        "on": "錯誤：on our ability 不自然",
+        "at": "錯誤：at our ability 不自然",
+        "with": "錯誤：with our ability 表示伴隨",
+        "for": "錯誤：for our ability 表示目的",
+        "by": "錯誤：by our ability 表示方式"
+      },
+      "category": "attitude"
+    },
+    {
+      "id": "in_020",
+      "sentence": "Several updates were made ___ the latest version of the software.",
+      "answer": "in",
+      "explanation": "in 表示在某版本或文件之中",
+      "difficulty": "intermediate",
+      "scenario": "email",
+      "alternatives": {
+        "on": "錯誤：on the version 偏向討論主題",
+        "at": "錯誤：at the version 不自然",
+        "with": "錯誤：with the version 表示伴隨",
+        "for": "錯誤：for the version 表示目的",
+        "by": "錯誤：by the version 表示由其完成"
+      },
+      "category": "update"
+    },
+    {
+      "id": "in_021",
+      "sentence": "The manager is experienced ___ handling cross-cultural teams.",
+      "answer": "in",
+      "explanation": "'experienced in' 表示在某領域有經驗",
+      "difficulty": "intermediate",
+      "scenario": "interview",
+      "alternatives": {
+        "on": "錯誤：on handling 偏向主題",
+        "at": "錯誤：at handling 不自然",
+        "with": "錯誤：with handling 表示伴隨",
+        "for": "錯誤：for handling 表示目的",
+        "by": "錯誤：by handling 表示方式"
+      },
+      "category": "professional_field"
+    },
+    {
+      "id": "in_022",
+      "sentence": "We are currently ___ negotiations with a potential partner.",
+      "answer": "in",
+      "explanation": "'in negotiations' 表示正在談判中",
+      "difficulty": "intermediate",
+      "scenario": "client communication",
+      "alternatives": {
+        "on": "錯誤：on negotiations 偏向主題",
+        "at": "錯誤：at negotiations 偏向地點",
+        "with": "錯誤：with negotiations 表示伴隨",
+        "for": "錯誤：for negotiations 表示目的",
+        "by": "錯誤：by negotiations 表示方式"
+      },
+      "category": "status"
+    },
+    {
+      "id": "in_023",
+      "sentence": "His strength lies ___ problem-solving and critical thinking.",
+      "answer": "in",
+      "explanation": "in 表示強項所在的領域",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "on": "錯誤：on problem-solving 偏向主題",
+        "at": "錯誤：at problem-solving 不自然",
+        "with": "錯誤：with problem-solving 表示伴隨",
+        "for": "錯誤：for problem-solving 表示目的",
+        "by": "錯誤：by problem-solving 表示方式"
+      },
+      "category": "strength"
+    },
+    {
+      "id": "in_024",
+      "sentence": "We observed a decline ___ market demand this quarter.",
+      "answer": "in",
+      "explanation": "in 表示在數據或範圍上的下降",
+      "difficulty": "intermediate",
+      "scenario": "presentation",
+      "alternatives": {
+        "on": "錯誤：on market demand 偏向主題",
+        "at": "錯誤：at market demand 不自然",
+        "with": "錯誤：with market demand 表示伴隨",
+        "for": "錯誤：for market demand 表示目的",
+        "by": "錯誤：by market demand 表示方式"
+      },
+      "category": "measurement"
+    },
+    {
+      "id": "in_025",
+      "sentence": "In her speech, she highlighted the importance of ethics ___ business.",
+      "answer": "in",
+      "explanation": "in business 表示在商業領域中",
+      "difficulty": "beginner",
+      "scenario": "presentation",
+      "alternatives": {
+        "on": "錯誤：on business 偏向主題",
+        "at": "錯誤：at business 不自然",
+        "with": "錯誤：with business 表示伴隨",
+        "for": "錯誤：for business 表示目的",
+        "by": "錯誤：by business 表示方式"
+      },
+      "category": "professional_field"
+    },
+    {
+      "id": "in_026",
+      "sentence": "We need to invest more resources ___ research and development.",
+      "answer": "in",
+      "explanation": "in 表示投入資源到某領域",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "on": "錯誤：on research 偏向主題",
+        "at": "錯誤：at research 偏向地點",
+        "with": "錯誤：with research 表示伴隨",
+        "for": "錯誤：for research 表示目的",
+        "by": "錯誤：by research 表示方式"
+      },
+      "category": "investment"
+    },
+    {
+      "id": "in_027",
+      "sentence": "They are leaders ___ the field of artificial intelligence.",
+      "answer": "in",
+      "explanation": "in the field 表示在某專業領域中",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "on": "錯誤：on the field 偏向物理表面",
+        "at": "錯誤：at the field 偏向地點",
+        "with": "錯誤：with the field 表示伴隨",
+        "for": "錯誤：for the field 表示目的",
+        "by": "錯誤：by the field 表示方式"
+      },
+      "category": "professional_field"
+    },
+    {
+      "id": "in_028",
+      "sentence": "The company is facing challenges ___ adapting to new regulations.",
+      "answer": "in",
+      "explanation": "in adapting 表示在適應過程中",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "on": "錯誤：on adapting 偏向主題",
+        "at": "錯誤：at adapting 不自然",
+        "with": "錯誤：with adapting 表示伴隨",
+        "for": "錯誤：for adapting 表示目的",
+        "by": "錯誤：by adapting 表示方式"
+      },
+      "category": "status"
+    },
+    {
+      "id": "in_029",
+      "sentence": "Our biggest achievement this year was success ___ entering the Asian market.",
+      "answer": "in",
+      "explanation": "success in 表示在某方面取得成功",
+      "difficulty": "intermediate",
+      "scenario": "presentation",
+      "alternatives": {
+        "on": "錯誤：on entering 偏向主題",
+        "at": "錯誤：at entering 不自然",
+        "with": "錯誤：with entering 表示伴隨",
+        "for": "錯誤：for entering 表示目的",
+        "by": "錯誤：by entering 表示方式"
+      },
+      "category": "achievement"
+    },
+    {
+      "id": "in_030",
+      "sentence": "Her creativity is evident ___ every aspect of her work.",
+      "answer": "in",
+      "explanation": "in 表示某特徵體現在某範圍中",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "on": "錯誤：on every aspect 偏向主題",
+        "at": "錯誤：at every aspect 不自然",
+        "with": "錯誤：with every aspect 表示伴隨",
+        "for": "錯誤：for every aspect 表示目的",
+        "by": "錯誤：by every aspect 表示方式"
+      },
+      "category": "quality"
     }
   ],
   "commonMistakes": [

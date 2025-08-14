@@ -248,6 +248,246 @@
         "by": "錯誤：by表示手段"
       },
       "category": "feedback"
+    },
+    {
+      "id": "with_016",
+      "sentence": "During the workshop, I exchanged ideas ___ colleagues from different departments.",
+      "answer": "with",
+      "explanation": "exchange ideas with 表示與某人交換想法",
+      "difficulty": "beginner",
+      "scenario": "training",
+      "alternatives": {
+        "in": "錯誤：in不表示交流對象",
+        "on": "錯誤：on用於主題而非對象",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "communication"
+    },
+    {
+      "id": "with_017",
+      "sentence": "I often brainstorm ___ the product team before launching new features.",
+      "answer": "with",
+      "explanation": "brainstorm with 表示與某人共同討論想法",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示合作討論對象",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_018",
+      "sentence": "Please liaise ___ our legal department to ensure compliance.",
+      "answer": "with",
+      "explanation": "liaise with 表示與某人保持聯繫或協調",
+      "difficulty": "beginner",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不表示聯繫對象",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "communication"
+    },
+    {
+      "id": "with_019",
+      "sentence": "She met ___ the investors to discuss funding opportunities.",
+      "answer": "with",
+      "explanation": "meet with 表示與某人開會或會面",
+      "difficulty": "beginner",
+      "scenario": "business",
+      "alternatives": {
+        "in": "錯誤：in不表示會面對象",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "meeting"
+    },
+    {
+      "id": "with_020",
+      "sentence": "Our HR department works closely ___ management to improve employee satisfaction.",
+      "answer": "with",
+      "explanation": "work closely with 表示密切合作",
+      "difficulty": "beginner",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不表示合作對象",
+        "on": "錯誤：on用於項目",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_021",
+      "sentence": "The report was prepared in collaboration ___ external consultants.",
+      "answer": "with",
+      "explanation": "in collaboration with 表示與某人合作完成",
+      "difficulty": "intermediate",
+      "scenario": "reporting",
+      "alternatives": {
+        "in": "錯誤：in collaboration in 不正確",
+        "on": "錯誤：on不表示合作",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_022",
+      "sentence": "The manager is busy ___ year-end performance reviews.",
+      "answer": "with",
+      "explanation": "busy with 表示忙於某事",
+      "difficulty": "intermediate",
+      "scenario": "workload",
+      "alternatives": {
+        "in": "錯誤：in不表示忙於",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不表示忙於",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "status"
+    },
+    {
+      "id": "with_023",
+      "sentence": "The CEO aligned the company's vision ___ the global market trends.",
+      "answer": "with",
+      "explanation": "align with 表示與某事保持一致",
+      "difficulty": "intermediate",
+      "scenario": "strategy",
+      "alternatives": {
+        "in": "錯誤：in不表示對齊",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不正確",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "strategy"
+    },
+    {
+      "id": "with_024",
+      "sentence": "The project manager conferred ___ the team leaders before making a decision.",
+      "answer": "with",
+      "explanation": "confer with 表示與某人商討",
+      "difficulty": "intermediate",
+      "scenario": "decision making",
+      "alternatives": {
+        "in": "錯誤：in不表示商討",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "communication"
+    },
+    {
+      "id": "with_025",
+      "sentence": "The marketing team is experimenting ___ a new campaign format.",
+      "answer": "with",
+      "explanation": "experiment with 表示嘗試新方法",
+      "difficulty": "intermediate",
+      "scenario": "marketing",
+      "alternatives": {
+        "in": "錯誤：in不表示嘗試",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不表示嘗試",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "innovation"
+    },
+    {
+      "id": "with_026",
+      "sentence": "The speaker engaged actively ___ the audience during the Q&A session.",
+      "answer": "with",
+      "explanation": "engage with 表示與某人互動",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不表示互動對象",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "interaction"
+    },
+    {
+      "id": "with_027",
+      "sentence": "The proposal is consistent ___ our company's long-term goals.",
+      "answer": "with",
+      "explanation": "consistent with 表示與某事一致",
+      "difficulty": "advanced",
+      "scenario": "strategy",
+      "alternatives": {
+        "in": "錯誤：in不表示一致",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不表示一致",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "strategy"
+    },
+    {
+      "id": "with_028",
+      "sentence": "He credited his success ___ the support of his mentors.",
+      "answer": "with",
+      "explanation": "credit something with 表示將某事歸功於某人",
+      "difficulty": "advanced",
+      "scenario": "acknowledgment",
+      "alternatives": {
+        "in": "錯誤：in不表示歸功",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不表示歸功",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "acknowledgment"
+    },
+    {
+      "id": "with_029",
+      "sentence": "The contract is binding only if signed ___ both parties.",
+      "answer": "with",
+      "explanation": "signed with 表示由雙方簽署",
+      "difficulty": "advanced",
+      "scenario": "legal",
+      "alternatives": {
+        "in": "錯誤：in不表示簽署對象",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示簽署人"
+      },
+      "category": "legal"
+    },
+    {
+      "id": "with_030",
+      "sentence": "The analyst correlated the market data ___ the latest economic indicators.",
+      "answer": "with",
+      "explanation": "correlate with 表示將兩者關聯起來",
+      "difficulty": "advanced",
+      "scenario": "analysis",
+      "alternatives": {
+        "in": "錯誤：in不表示關聯",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不表示關聯",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "analysis"
     }
   ],
   "commonMistakes": [

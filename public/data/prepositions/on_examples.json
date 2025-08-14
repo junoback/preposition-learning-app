@@ -248,6 +248,246 @@
         "by": "錯誤：by表示方式"
       },
       "category": "opportunity"
+    },
+    {
+      "id": "on_016",
+      "sentence": "Our quarterly bonus depends ___ meeting the sales target.",
+      "answer": "on",
+      "explanation": "'depend on' 表示依賴或取決於某條件",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域或範圍",
+        "at": "錯誤：at不表示依賴",
+        "with": "錯誤：with表示伴隨或工具",
+        "for": "錯誤：for表示目的或期間",
+        "by": "錯誤：by表示方式或手段"
+      },
+      "category": "condition"
+    },
+    {
+      "id": "on_017",
+      "sentence": "She will deliver a keynote speech ___ the impact of AI in finance.",
+      "answer": "on",
+      "explanation": "'speech on' 表示演講的主題",
+      "difficulty": "beginner",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示工具或合作",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示作者或方式"
+      },
+      "category": "presentation_topic"
+    },
+    {
+      "id": "on_018",
+      "sentence": "Let's focus our discussion ___ the budget proposal first.",
+      "answer": "on",
+      "explanation": "'focus on' 表示專注於某個具體項目",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或方向",
+        "with": "錯誤：with表示工具或合作",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "focus"
+    },
+    {
+      "id": "on_019",
+      "sentence": "The manager insisted ___ having weekly progress updates.",
+      "answer": "on",
+      "explanation": "'insist on' 表示堅持做某事",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in用於領域或範圍",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "requirement"
+    },
+    {
+      "id": "on_020",
+      "sentence": "They briefed us ___ the latest market trends.",
+      "answer": "on",
+      "explanation": "'brief on' 表示向某人提供關於某主題的資訊",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於範圍或領域",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示工具或伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "information"
+    },
+    {
+      "id": "on_021",
+      "sentence": "Her performance will reflect positively ___ the whole department.",
+      "answer": "on",
+      "explanation": "'reflect on' 表示對...產生影響",
+      "difficulty": "intermediate",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "impact"
+    },
+    {
+      "id": "on_022",
+      "sentence": "Our decision was predicated ___ the results of the pilot study.",
+      "answer": "on",
+      "explanation": "'predicated on' 表示以...為基礎",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於範圍或領域",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "decision_basis"
+    },
+    {
+      "id": "on_023",
+      "sentence": "We agreed to follow up ___ the client after the demo.",
+      "answer": "on",
+      "explanation": "'follow up on' 表示後續處理某事",
+      "difficulty": "advanced",
+      "scenario": "client_communication",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示伴隨或合作",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "follow_up"
+    },
+    {
+      "id": "on_024",
+      "sentence": "The policy has a direct bearing ___ employee morale.",
+      "answer": "on",
+      "explanation": "'bearing on' 表示與某事有關係或影響",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域或範圍",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示工具或伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "impact"
+    },
+    {
+      "id": "on_025",
+      "sentence": "He elaborated ___ the reasons behind the budget cut.",
+      "answer": "on",
+      "explanation": "'elaborate on' 表示詳細說明",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "explanation"
+    },
+    {
+      "id": "on_026",
+      "sentence": "Our success hinges ___ the approval of the board.",
+      "answer": "on",
+      "explanation": "'hinge on' 表示完全取決於某事",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域或範圍",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示伴隨或合作",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "condition"
+    },
+    {
+      "id": "on_027",
+      "sentence": "He consulted us ___ the potential risks before proceeding.",
+      "answer": "on",
+      "explanation": "'consult on' 表示就某事徵求意見",
+      "difficulty": "advanced",
+      "scenario": "client_communication",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示合作對象",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "consultation"
+    },
+    {
+      "id": "on_028",
+      "sentence": "We are embarking ___ a new phase of product development.",
+      "answer": "on",
+      "explanation": "'embark on' 表示開始新的重要任務",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in用於領域或範圍",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示工具或合作",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "project_start"
+    },
+    {
+      "id": "on_029",
+      "sentence": "The CEO touched briefly ___ the company's expansion plans.",
+      "answer": "on",
+      "explanation": "'touch on' 表示簡要提及某主題",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "presentation_topic"
+    },
+    {
+      "id": "on_030",
+      "sentence": "We deliberated ___ the pros and cons before making the decision.",
+      "answer": "on",
+      "explanation": "'deliberate on' 表示仔細討論某事",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於範圍或領域",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "decision_making"
     }
   ],
   "commonMistakes": [
