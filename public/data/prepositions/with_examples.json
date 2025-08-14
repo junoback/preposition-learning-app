@@ -1,0 +1,259 @@
+{
+  "preposition": "with",
+  "title": "介系詞 WITH 用法指南",
+  "description": "WITH 用於表示與他人合作、使用工具、或伴隨狀態。",
+  "rules": [
+    "表示合作關係：work with, collaborate with, meet with",
+    "表示使用工具：communicate with email, work with software",
+    "表示伴隨狀態：satisfied with, familiar with, busy with",
+    "表示具備條件：equipped with, provided with, armed with"
+  ],
+  "examples": [
+    {
+      "id": "with_001",
+      "sentence": "I work closely ___ the marketing team on this project.",
+      "answer": "with",
+      "explanation": "'work with' 是固定搭配，表示與他人合作",
+      "difficulty": "beginner",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in用於領域專業",
+        "on": "錯誤：on用於具體項目",
+        "at": "錯誤：at用於具體地點",
+        "for": "錯誤：for表示目的或期間",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_002",
+      "sentence": "I had a productive discussion ___ the hiring manager during the interview.",
+      "answer": "with",
+      "explanation": "與人進行交流時用 with",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in不表示對話對象",
+        "on": "錯誤：on用於主題而非對象",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的而非對象",
+        "by": "錯誤：by表示手段"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_003",
+      "sentence": "Please confirm the meeting time ___ our supplier by email.",
+      "answer": "with",
+      "explanation": "確認時間是與對方協商，使用 with",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示溝通對象",
+        "on": "錯誤：on用於主題而非對象",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示手段"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_004",
+      "sentence": "I am familiar ___ the latest testing procedures.",
+      "answer": "with",
+      "explanation": "familiar with 表示熟悉某事物",
+      "difficulty": "beginner",
+      "scenario": "training",
+      "alternatives": {
+        "in": "錯誤：familiar in不自然",
+        "on": "錯誤：familiar on不正確",
+        "at": "錯誤：at不表示熟悉",
+        "for": "錯誤：for不表示熟悉",
+        "by": "錯誤：by不表示熟悉"
+      },
+      "category": "knowledge"
+    },
+    {
+      "id": "with_005",
+      "sentence": "I will coordinate ___ the design team to finalize the product layout.",
+      "answer": "with",
+      "explanation": "coordinate with 表示與某人協調合作",
+      "difficulty": "beginner",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不表示協調對象",
+        "on": "錯誤：on用於項目",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_006",
+      "sentence": "Our company partners ___ several overseas firms to expand market reach.",
+      "answer": "with",
+      "explanation": "partner with 表示合作夥伴關係",
+      "difficulty": "intermediate",
+      "scenario": "business",
+      "alternatives": {
+        "in": "錯誤：in不表示合作夥伴",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_007",
+      "sentence": "I negotiated ___ the vendor to get a better price.",
+      "answer": "with",
+      "explanation": "negotiate with 表示與對方談判",
+      "difficulty": "intermediate",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in不表示談判對象",
+        "on": "錯誤：on用於話題",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "negotiation"
+    },
+    {
+      "id": "with_008",
+      "sentence": "Please share the document ___ the project stakeholders.",
+      "answer": "with",
+      "explanation": "share with 表示與某人分享",
+      "difficulty": "intermediate",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：in不表示接收對象",
+        "on": "錯誤：on用於平台",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "communication"
+    },
+    {
+      "id": "with_009",
+      "sentence": "I collaborated ___ the engineering team to solve the technical issue.",
+      "answer": "with",
+      "explanation": "collaborate with 表示與某人合作",
+      "difficulty": "intermediate",
+      "scenario": "problem solving",
+      "alternatives": {
+        "in": "錯誤：in不表示合作",
+        "on": "錯誤：on用於項目",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "with_010",
+      "sentence": "She is satisfied ___ the results of the project.",
+      "answer": "with",
+      "explanation": "satisfied with 表示對某事感到滿意",
+      "difficulty": "intermediate",
+      "scenario": "feedback",
+      "alternatives": {
+        "in": "錯誤：in不表示滿意",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不表示滿意",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "emotion"
+    },
+    {
+      "id": "with_011",
+      "sentence": "The software is compatible ___ multiple operating systems.",
+      "answer": "with",
+      "explanation": "compatible with 表示相容",
+      "difficulty": "advanced",
+      "scenario": "technical",
+      "alternatives": {
+        "in": "錯誤：in不表示相容",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不正確",
+        "for": "錯誤：for表示用途",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "technology"
+    },
+    {
+      "id": "with_012",
+      "sentence": "The manager entrusted me ___ leading the client presentation.",
+      "answer": "with",
+      "explanation": "entrust someone with something 表示委託某人負責某事",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不正確",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不正確",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示手段"
+      },
+      "category": "responsibility"
+    },
+    {
+      "id": "with_013",
+      "sentence": "Our team is equipped ___ the latest testing devices.",
+      "answer": "with",
+      "explanation": "equipped with 表示配備某物",
+      "difficulty": "advanced",
+      "scenario": "technical",
+      "alternatives": {
+        "in": "錯誤：in不表示配備",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不正確",
+        "for": "錯誤：for表示用途",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "equipment"
+    },
+    {
+      "id": "with_014",
+      "sentence": "He engaged ___ industry experts to review the proposal.",
+      "answer": "with",
+      "explanation": "engage with 表示與某人互動交流",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示交流",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示手段"
+      },
+      "category": "interaction"
+    },
+    {
+      "id": "with_015",
+      "sentence": "The client was impressed ___ our innovative solution.",
+      "answer": "with",
+      "explanation": "impressed with 表示對某事物印象深刻",
+      "difficulty": "advanced",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in不表示印象深刻",
+        "on": "錯誤：on不正確",
+        "at": "錯誤：at不表示印象",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示手段"
+      },
+      "category": "feedback"
+    }
+  ],
+  "commonMistakes": [
+    "混淆 'work with' 和 'work for'：with表示合作，for表示為誰工作",
+    "工具使用錯誤：應為 communicate with email，不是 by email",
+    "狀態表達錯誤：應為 satisfied with results，不是 satisfied on",
+    "合作關係錯誤：應為 collaborate with someone，不是 collaborate to someone"
+  ]
+}

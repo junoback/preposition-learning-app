@@ -1,0 +1,259 @@
+{
+  "preposition": "by",
+  "title": "介系詞 BY 用法指南",
+  "description": "BY 用於表示方式、執行者、截止時間、或程度差異。",
+  "rules": [
+    "表示方式方法：by email, by phone, by working hard",
+    "表示執行者：completed by team, managed by director",
+    "表示截止時間：by Friday, by 5 PM, by the deadline",
+    "表示程度差異：increase by 20%, improve by half"
+  ],
+  "examples": [
+    {
+      "id": "by_001",
+      "sentence": "The report was submitted ___ the assistant before the meeting.",
+      "answer": "by",
+      "explanation": "被動語態中使用 by 來表示動作的執行者。",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域或範圍",
+        "on": "錯誤：on用於具體任務",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示使用工具",
+        "for": "錯誤：for表示目的或對象"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_002",
+      "sentence": "Please send the updated proposal ___ email.",
+      "answer": "by",
+      "explanation": "by + 交通或傳遞方式，表示傳遞媒介。",
+      "difficulty": "beginner",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：in用於時間或空間範圍",
+        "on": "錯誤：on不直接用於傳送方式",
+        "at": "錯誤：at用於位置或時間點",
+        "with": "錯誤：with用於使用的工具或材料",
+        "for": "錯誤：for表示目的或對象"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_003",
+      "sentence": "All candidates must arrive ___ 9 AM on Monday.",
+      "answer": "by",
+      "explanation": "by + 時間，表示不遲於該時間。",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in表示經過某段時間後",
+        "on": "錯誤：on表示具體日期，不表示截止",
+        "at": "錯誤：at表示時間點，不表示期限",
+        "with": "錯誤：with不表示時間",
+        "for": "錯誤：for表示時間長度"
+      },
+      "category": "deadline"
+    },
+    {
+      "id": "by_004",
+      "sentence": "Sales increased ___ 15% compared to last quarter.",
+      "answer": "by",
+      "explanation": "by 用於表示變化或差異的程度。",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示數值差異",
+        "on": "錯誤：on用於位置或依據",
+        "at": "錯誤：at不表示變化幅度",
+        "with": "錯誤：with不表示數值變化",
+        "for": "錯誤：for不表示變化量"
+      },
+      "category": "difference"
+    },
+    {
+      "id": "by_005",
+      "sentence": "The keynote speech will be delivered ___ our CEO.",
+      "answer": "by",
+      "explanation": "被動語態，使用 by 來表示執行者。",
+      "difficulty": "beginner",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點或時間",
+        "with": "錯誤：with用於工具或合作",
+        "for": "錯誤：for用於目的或對象"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_006",
+      "sentence": "Please complete the design draft ___ the end of this week.",
+      "answer": "by",
+      "explanation": "by 表示不晚於某個期限完成任務。",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in表示經過一段時間",
+        "on": "錯誤：on表示日期，不表示截止",
+        "at": "錯誤：at表示時間點，不表示截止",
+        "with": "錯誤：with用於手段或工具",
+        "for": "錯誤：for表示目的或對象"
+      },
+      "category": "deadline"
+    },
+    {
+      "id": "by_007",
+      "sentence": "The financial audit was conducted ___ an external agency.",
+      "answer": "by",
+      "explanation": "被動語態，使用 by 來指出執行者。",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於地點或領域",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with用於工具",
+        "for": "錯誤：for用於目的"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_008",
+      "sentence": "You can log in to the system ___ entering your ID and password.",
+      "answer": "by",
+      "explanation": "by + 動名詞，表示完成某事的方法。",
+      "difficulty": "intermediate",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：in不直接表示方式",
+        "on": "錯誤：on不表示方法",
+        "at": "錯誤：at不表示方式",
+        "with": "錯誤：with表示使用工具，不是行為",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_009",
+      "sentence": "We reduced the error rate ___ implementing stricter quality checks.",
+      "answer": "by",
+      "explanation": "by + 動名詞，表示達成結果的手段。",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不直接表示方法",
+        "on": "錯誤：on不表示手段",
+        "at": "錯誤：at不表示手段",
+        "with": "錯誤：with表示工具",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_010",
+      "sentence": "The maintenance work must be finished ___ tomorrow noon.",
+      "answer": "by",
+      "explanation": "by 表示最遲完成的時間。",
+      "difficulty": "intermediate",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in表示時間長度",
+        "on": "錯誤：on表示日期",
+        "at": "錯誤：at表示時間點，不表示截止",
+        "with": "錯誤：with不表示時間",
+        "for": "錯誤：for表示目的或持續時間"
+      },
+      "category": "deadline"
+    },
+    {
+      "id": "by_011",
+      "sentence": "The software was developed ___ a cross-functional team across three countries.",
+      "answer": "by",
+      "explanation": "被動語態使用 by 來表示誰完成了工作。",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in表示地點或領域",
+        "on": "錯誤：on用於專案主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示使用工具",
+        "for": "錯誤：for表示目的或對象"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_012",
+      "sentence": "Operational costs were cut ___ nearly 30% after the restructuring.",
+      "answer": "by",
+      "explanation": "by 用於表示變化幅度。",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示變化幅度",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at不表示數值變化",
+        "with": "錯誤：with不表示差異",
+        "for": "錯誤：for不表示變化量"
+      },
+      "category": "difference"
+    },
+    {
+      "id": "by_013",
+      "sentence": "You can improve your negotiation skills ___ practicing with real scenarios.",
+      "answer": "by",
+      "explanation": "by + 動名詞，表示達成某事的方式。",
+      "difficulty": "advanced",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in不直接表示方式",
+        "on": "錯誤：on不表示方式",
+        "at": "錯誤：at不表示方法",
+        "with": "錯誤：with表示使用工具",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "method"
+    },
+    {
+      "id": "by_014",
+      "sentence": "The contract must be signed ___ both parties before the project starts.",
+      "answer": "by",
+      "explanation": "by 表示完成動作的主體。",
+      "difficulty": "advanced",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in不表示動作主體",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示使用的工具",
+        "for": "錯誤：for表示目的"
+      },
+      "category": "agent_doer"
+    },
+    {
+      "id": "by_015",
+      "sentence": "The final decision will be made ___ the board of directors.",
+      "answer": "by",
+      "explanation": "被動語態中 by 表示作決定的人。",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於時間或地點",
+        "with": "錯誤：with用於合作關係",
+        "for": "錯誤：for用於目的或對象"
+      },
+      "category": "agent_doer"
+    }
+  ],
+  "commonMistakes": [
+    "混淆 'by' 和 'with'：by表示方式或執行者，with表示使用工具或陪伴",
+    "時間用法錯誤：by表示截止時間，at表示精確時間點",
+    "被動語態錯誤：正確用法是 completed by someone，不是 completed from someone",
+    "數值變化表達錯誤：increase by 20%，不是 increase for 20%"
+  ]
+}

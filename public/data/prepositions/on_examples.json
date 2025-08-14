@@ -1,0 +1,259 @@
+{
+  "preposition": "on",
+  "title": "介系詞 ON 用法指南",
+  "description": "ON 用於表示在具體項目上工作、基於某事物、或在特定日期。",
+  "rules": [
+    "表示工作項目：work on, focus on, concentrate on",
+    "表示依據：based on, depend on, rely on",
+    "表示日期：on Monday, on July 15, on Christmas",
+    "表示主題：presentation on, report on, meeting on"
+  ],
+  "examples": [
+    {
+      "id": "on_001",
+      "sentence": "I'm currently working ___ the quarterly report.",
+      "answer": "on",
+      "explanation": "'work on' 是固定搭配，表示從事某個具體項目",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域專業",
+        "at": "錯誤：at用於具體地點",
+        "with": "錯誤：with表示合作關係",
+        "for": "錯誤：for表示目的或期間",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "work_projects"
+    },
+    {
+      "id": "on_002",
+      "sentence": "She gave a presentation ___ our new marketing strategy.",
+      "answer": "on",
+      "explanation": "'presentation on' 表示簡報的主題內容",
+      "difficulty": "beginner",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in用於範圍或領域",
+        "at": "錯誤：at用於地點或活動現場",
+        "with": "錯誤：with表示工具或合作",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式或作者"
+      },
+      "category": "presentation_topic"
+    },
+    {
+      "id": "on_003",
+      "sentence": "We agreed ___ the key points during the meeting.",
+      "answer": "on",
+      "explanation": "'agree on' 表示對具體事項達成共識",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於大範圍的共識",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示與某人達成共識",
+        "for": "錯誤：for表示為了某事達成一致",
+        "by": "錯誤：by表示透過某種方式"
+      },
+      "category": "agreement"
+    },
+    {
+      "id": "on_004",
+      "sentence": "The report is based ___ last year's sales data.",
+      "answer": "on",
+      "explanation": "'based on' 是固定用法，表示依據",
+      "difficulty": "beginner",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：in表示包含在某物中",
+        "at": "錯誤：at不表示依據",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示作者或方式"
+      },
+      "category": "reference"
+    },
+    {
+      "id": "on_005",
+      "sentence": "We will meet ___ Monday to finalize the contract.",
+      "answer": "on",
+      "explanation": "on + 具體日期或星期",
+      "difficulty": "beginner",
+      "scenario": "client_communication",
+      "alternatives": {
+        "in": "錯誤：in用於月份或年份",
+        "at": "錯誤：at用於具體時間點",
+        "with": "錯誤：with不表示日期",
+        "for": "錯誤：for表示目的或期間",
+        "by": "錯誤：by表示期限"
+      },
+      "category": "schedule"
+    },
+    {
+      "id": "on_006",
+      "sentence": "He is focusing ___ improving customer satisfaction.",
+      "answer": "on",
+      "explanation": "'focus on' 表示專注於某個任務或目標",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或方向",
+        "with": "錯誤：with表示合作或使用工具",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "focus"
+    },
+    {
+      "id": "on_007",
+      "sentence": "Please provide feedback ___ the draft proposal.",
+      "answer": "on",
+      "explanation": "'feedback on' 表示對某個事物的意見",
+      "difficulty": "intermediate",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：in不表示針對某事",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示工具",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "feedback"
+    },
+    {
+      "id": "on_008",
+      "sentence": "The decision was made ___ careful consideration of the risks.",
+      "answer": "on",
+      "explanation": "'on consideration of' 表示基於某種考量",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in表示在某環境中",
+        "at": "錯誤：at不表示依據",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "decision_basis"
+    },
+    {
+      "id": "on_009",
+      "sentence": "We are collaborating ___ a new software development project.",
+      "answer": "on",
+      "explanation": "'collaborate on' 表示合作開展具體項目",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in用於領域或範圍",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示合作對象",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "collaboration"
+    },
+    {
+      "id": "on_010",
+      "sentence": "The workshop will focus ___ advanced negotiation skills.",
+      "answer": "on",
+      "explanation": "'focus on' 用於明確的課題或技能",
+      "difficulty": "intermediate",
+      "scenario": "training",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或方向",
+        "with": "錯誤：with表示工具",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "training_topic"
+    },
+    {
+      "id": "on_011",
+      "sentence": "Her promotion was contingent ___ meeting all performance goals.",
+      "answer": "on",
+      "explanation": "'contingent on' 表示取決於某事",
+      "difficulty": "advanced",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in用於範圍",
+        "at": "錯誤：at不表示依賴關係",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "condition"
+    },
+    {
+      "id": "on_012",
+      "sentence": "We aligned our strategy ___ the client's expectations.",
+      "answer": "on",
+      "explanation": "'align on' 表示在具體事項上保持一致",
+      "difficulty": "advanced",
+      "scenario": "client_communication",
+      "alternatives": {
+        "in": "錯誤：in用於範圍或領域",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示合作對象",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "alignment"
+    },
+    {
+      "id": "on_013",
+      "sentence": "The team delivered ___ the agreed timeline.",
+      "answer": "on",
+      "explanation": "'deliver on' 表示履行承諾或達成目標",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in表示在...內",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示工具或伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示截止時間"
+      },
+      "category": "commitment"
+    },
+    {
+      "id": "on_014",
+      "sentence": "The contract is binding ___ all parties involved.",
+      "answer": "on",
+      "explanation": "'binding on' 表示對...具約束力",
+      "difficulty": "advanced",
+      "scenario": "client_communication",
+      "alternatives": {
+        "in": "錯誤：in不表示約束",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示合作",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示作者或方式"
+      },
+      "category": "legal"
+    },
+    {
+      "id": "on_015",
+      "sentence": "We capitalized ___ the opportunity to expand into new markets.",
+      "answer": "on",
+      "explanation": "'capitalize on' 表示善用機會",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "at": "錯誤：at用於地點或時間點",
+        "with": "錯誤：with表示工具",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "opportunity"
+    }
+  ],
+  "commonMistakes": [
+    "混淆 'work on' 和 'work in'：on用於具體項目，in用於領域",
+    "日期表達錯誤：on用於具體日期，in用於月份年份",
+    "依據表達錯誤：based on something，不是 based in",
+    "主題用法錯誤：meeting on topic，不是 meeting about topic"
+  ]
+}

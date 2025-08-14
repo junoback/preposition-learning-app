@@ -1,0 +1,259 @@
+{
+  "preposition": "in",
+  "title": "介系詞 IN 用法指南",
+  "description": "IN 用於表示在某個領域、時間範圍內，或處於某種狀態中。",
+  "rules": [
+    "表示專業領域：experience in, expertise in, specialize in",
+    "表示時間範圍：in the morning, in March, in 2025",
+    "表示地點範圍：in the office, in the building, in Taiwan",
+    "表示狀態：in progress, in charge, in trouble"
+  ],
+  "examples": [
+    {
+      "id": "in_001",
+      "sentence": "I have 5 years of experience ___ software development.",
+      "answer": "in",
+      "explanation": "'experience in' 是固定搭配，表示在某領域的經驗",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "on": "錯誤：on用於具體項目",
+        "at": "錯誤：at用於具體地點",
+        "with": "錯誤：with表示合作關係",
+        "for": "錯誤：for表示目的或期間",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "professional_field"
+    },
+    {
+      "id": "in_002",
+      "sentence": "She is specialized ___ digital marketing strategies.",
+      "answer": "in",
+      "explanation": "'specialized in' 表示專精於某領域",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "on": "錯誤：on表示在某個表面或主題",
+        "at": "錯誤：at用於具體地點",
+        "with": "錯誤：with表示使用或合作",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "professional_field"
+    },
+    {
+      "id": "in_003",
+      "sentence": "Our office is located ___ downtown Taipei.",
+      "answer": "in",
+      "explanation": "in 表示在某地區範圍內",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "on": "錯誤：on用於街道名稱",
+        "at": "錯誤：at用於具體地址或點",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示在旁邊"
+      },
+      "category": "location"
+    },
+    {
+      "id": "in_004",
+      "sentence": "The training will be held ___ the first week of June.",
+      "answer": "in",
+      "explanation": "in 用於較長的時間範圍，例如月份、週",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "on": "錯誤：on用於具體日期",
+        "at": "錯誤：at用於具體時間點",
+        "with": "錯誤：with表示伴隨",
+        "for": "錯誤：for表示持續時間",
+        "by": "錯誤：by表示截止時間"
+      },
+      "category": "time"
+    },
+    {
+      "id": "in_005",
+      "sentence": "He is currently ___ charge of the design department.",
+      "answer": "in",
+      "explanation": "'in charge of' 是固定搭配，表示負責某事",
+      "difficulty": "beginner",
+      "scenario": "teamwork",
+      "alternatives": {
+        "on": "錯誤：on charge of 不存在",
+        "at": "錯誤：at charge of 不存在",
+        "with": "錯誤：with charge of 不存在",
+        "for": "錯誤：for charge of 不存在",
+        "by": "錯誤：by charge of 不存在"
+      },
+      "category": "responsibility"
+    },
+    {
+      "id": "in_006",
+      "sentence": "I read about the policy changes ___ the company newsletter.",
+      "answer": "in",
+      "explanation": "in 表示在某出版物或文件之中",
+      "difficulty": "intermediate",
+      "scenario": "email",
+      "alternatives": {
+        "on": "錯誤：on newsletter 不自然",
+        "at": "錯誤：at newsletter 不自然",
+        "with": "錯誤：with newsletter 表示伴隨",
+        "for": "錯誤：for newsletter 表示目的",
+        "by": "錯誤：by newsletter 表示由其撰寫"
+      },
+      "category": "communication"
+    },
+    {
+      "id": "in_007",
+      "sentence": "The project is still ___ progress and will be completed next month.",
+      "answer": "in",
+      "explanation": "'in progress' 表示正在進行中",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "on": "錯誤：on progress 不自然",
+        "at": "錯誤：at progress 不自然",
+        "with": "錯誤：with progress 表示伴隨",
+        "for": "錯誤：for progress 表示目的",
+        "by": "錯誤：by progress 表示方法"
+      },
+      "category": "status"
+    },
+    {
+      "id": "in_008",
+      "sentence": "He is well-known ___ the industry for his innovative ideas.",
+      "answer": "in",
+      "explanation": "in 表示在某產業或領域中",
+      "difficulty": "intermediate",
+      "scenario": "interview",
+      "alternatives": {
+        "on": "錯誤：on the industry 不自然",
+        "at": "錯誤：at the industry 不自然",
+        "with": "錯誤：with the industry 表示伴隨",
+        "for": "錯誤：for the industry 表示目的",
+        "by": "錯誤：by the industry 表示由…做出"
+      },
+      "category": "professional_field"
+    },
+    {
+      "id": "in_009",
+      "sentence": "We encountered unexpected challenges ___ the early phase of development.",
+      "answer": "in",
+      "explanation": "in 用於某階段或期間內",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "on": "錯誤：on the early phase 不自然",
+        "at": "錯誤：at the early phase 偏向時間點",
+        "with": "錯誤：with the early phase 表示伴隨",
+        "for": "錯誤：for the early phase 表示目的",
+        "by": "錯誤：by the early phase 表示截止"
+      },
+      "category": "time"
+    },
+    {
+      "id": "in_010",
+      "sentence": "She has confidence ___ her ability to lead the team.",
+      "answer": "in",
+      "explanation": "'confidence in' 表示對…有信心",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "on": "錯誤：on her ability 不自然",
+        "at": "錯誤：at her ability 不自然",
+        "with": "錯誤：with her ability 表示伴隨",
+        "for": "錯誤：for her ability 表示目的",
+        "by": "錯誤：by her ability 表示方式"
+      },
+      "category": "attitude"
+    },
+    {
+      "id": "in_011",
+      "sentence": "In my current role, I work closely with experts ___ various fields.",
+      "answer": "in",
+      "explanation": "in various fields 表示在各領域中",
+      "difficulty": "advanced",
+      "scenario": "teamwork",
+      "alternatives": {
+        "on": "錯誤：on various fields 不自然",
+        "at": "錯誤：at various fields 偏向地點",
+        "with": "錯誤：with various fields 表示伴隨",
+        "for": "錯誤：for various fields 表示目的",
+        "by": "錯誤：by various fields 表示方式"
+      },
+      "category": "professional_field"
+    },
+    {
+      "id": "in_012",
+      "sentence": "We made significant progress ___ improving our product design.",
+      "answer": "in",
+      "explanation": "in improving 表示在改進過程中",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "on": "錯誤：on improving 偏向主題而非範圍",
+        "at": "錯誤：at improving 不自然",
+        "with": "錯誤：with improving 表示伴隨",
+        "for": "錯誤：for improving 表示目的",
+        "by": "錯誤：by improving 表示方式"
+      },
+      "category": "status"
+    },
+    {
+      "id": "in_013",
+      "sentence": "His expertise lies ___ optimizing supply chain efficiency.",
+      "answer": "in",
+      "explanation": "in 表示專長領域",
+      "difficulty": "advanced",
+      "scenario": "interview",
+      "alternatives": {
+        "on": "錯誤：on optimizing 偏向動作主題",
+        "at": "錯誤：at optimizing 不自然",
+        "with": "錯誤：with optimizing 表示伴隨",
+        "for": "錯誤：for optimizing 表示目的",
+        "by": "錯誤：by optimizing 表示方式"
+      },
+      "category": "professional_field"
+    },
+    {
+      "id": "in_014",
+      "sentence": "We must remain adaptable ___ times of rapid market change.",
+      "answer": "in",
+      "explanation": "in times of 表示在某種時期或情況下",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "on": "錯誤：on times of 不自然",
+        "at": "錯誤：at times of 不自然",
+        "with": "錯誤：with times of 表示伴隨",
+        "for": "錯誤：for times of 表示目的",
+        "by": "錯誤：by times of 表示方式"
+      },
+      "category": "time"
+    },
+    {
+      "id": "in_015",
+      "sentence": "Your proposal is impressive, but there are gaps ___ the financial forecast.",
+      "answer": "in",
+      "explanation": "in 表示在某文件或部分中",
+      "difficulty": "advanced",
+      "scenario": "client communication",
+      "alternatives": {
+        "on": "錯誤：on the forecast 偏向討論",
+        "at": "錯誤：at the forecast 偏向地點",
+        "with": "錯誤：with the forecast 表示伴隨",
+        "for": "錯誤：for the forecast 表示目的",
+        "by": "錯誤：by the forecast 表示方式"
+      },
+      "category": "communication"
+    }
+  ],
+  "commonMistakes": [
+    "將 in 與 on 混用：in 用於範圍、領域，on 用於具體主題或表面",
+    "時間用法混淆：in 用於較長時間段，at 用於具體時間點，on 用於日期",
+    "地點用法混淆：in 用於區域或範圍，at 用於具體點，on 用於表面",
+    "固定搭配錯誤：如 'in charge of'、'in progress' 常被錯用為 on 或 at"
+  ]
+}

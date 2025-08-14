@@ -1,0 +1,259 @@
+{
+  "preposition": "for",
+  "title": "介系詞 FOR 用法指南",
+  "description": "FOR 用於表示目的、責任、時間期間、或對象。",
+  "rules": [
+    "表示責任：responsible for, accountable for, in charge for",
+    "表示目的：apply for, aim for, work for, designed for",
+    "表示時間期間：for 3 years, for a while, for the duration",
+    "表示對象：report for duty, solution for problems"
+  ],
+  "examples": [
+    {
+      "id": "for_001",
+      "sentence": "I'm responsible ___ managing the client accounts.",
+      "answer": "for",
+      "explanation": "'responsible for' 是固定搭配，表示對某事負責",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in用於領域專業",
+        "on": "錯誤：on用於具體項目",
+        "at": "錯誤：at用於具體地點",
+        "with": "錯誤：with表示合作關係",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "responsibility"
+    },
+    {
+      "id": "for_002",
+      "sentence": "I applied ___ the position of Product Manager.",
+      "answer": "for",
+      "explanation": "'apply for' 表示申請某個職位或機會",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in不表示申請對象",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨或合作",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_003",
+      "sentence": "She worked ___ a multinational company for five years.",
+      "answer": "for",
+      "explanation": "'work for' 表示受僱於某公司或組織",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in用於工作地點或部門",
+        "on": "錯誤：on用於項目",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示合作對象",
+        "by": "錯誤：by表示方式或作者"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_004",
+      "sentence": "This software is designed ___ managing inventory.",
+      "answer": "for",
+      "explanation": "'designed for' 表示設計的目的或用途",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示用途",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_005",
+      "sentence": "We have been working together ___ over a year now.",
+      "answer": "for",
+      "explanation": "'for' 表示時間期間",
+      "difficulty": "beginner",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in表示一段時間之後",
+        "on": "錯誤：on用於具體日期",
+        "at": "錯誤：at用於具體時間點",
+        "with": "錯誤：with表示合作",
+        "by": "錯誤：by表示截止時間"
+      },
+      "category": "time"
+    },
+    {
+      "id": "for_006",
+      "sentence": "Please prepare the report ___ tomorrow's meeting.",
+      "answer": "for",
+      "explanation": "'for' 表示目的或用途",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in用於時間範圍內",
+        "on": "錯誤：on用於具體日期",
+        "at": "錯誤：at用於時間點",
+        "with": "錯誤：with表示合作",
+        "by": "錯誤：by表示截止時間"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_007",
+      "sentence": "I have a question ___ the new policy.",
+      "answer": "for",
+      "explanation": "'question for' 表示對象或針對誰",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示提問對象",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "target"
+    },
+    {
+      "id": "for_008",
+      "sentence": "The training is mandatory ___ all employees.",
+      "answer": "for",
+      "explanation": "'mandatory for' 表示適用對象",
+      "difficulty": "beginner",
+      "scenario": "email",
+      "alternatives": {
+        "in": "錯誤：in不表示適用對象",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示執行者"
+      },
+      "category": "target"
+    },
+    {
+      "id": "for_009",
+      "sentence": "We are aiming ___ a 20% increase in sales this quarter.",
+      "answer": "for",
+      "explanation": "'aim for' 表示追求或目標",
+      "difficulty": "beginner",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in不表示目標",
+        "on": "錯誤：on用於依據或項目",
+        "at": "錯誤：at用於時間點",
+        "with": "錯誤：with表示工具或條件",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_010",
+      "sentence": "He will cover my tasks ___ the duration of my leave.",
+      "answer": "for",
+      "explanation": "'for the duration' 表示在某段時間內",
+      "difficulty": "beginner",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in不表示整個期間",
+        "on": "錯誤：on用於特定日期",
+        "at": "錯誤：at用於特定時間點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示截止時間"
+      },
+      "category": "time"
+    },
+    {
+      "id": "for_011",
+      "sentence": "She negotiated ___ better contract terms with the supplier.",
+      "answer": "for",
+      "explanation": "'negotiate for' 表示爭取目標",
+      "difficulty": "intermediate",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in不表示爭取",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示與誰交涉",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_012",
+      "sentence": "Our team is accountable ___ meeting the project deadline.",
+      "answer": "for",
+      "explanation": "'accountable for' 表示對某事負責",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：in用於領域",
+        "on": "錯誤：on用於項目",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示合作",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "responsibility"
+    },
+    {
+      "id": "for_013",
+      "sentence": "We budgeted extra funds ___ marketing activities.",
+      "answer": "for",
+      "explanation": "'budget for' 表示為特定用途分配資源",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in不表示資源用途",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示條件",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    },
+    {
+      "id": "for_014",
+      "sentence": "We need a solution ___ the system downtime issue.",
+      "answer": "for",
+      "explanation": "'solution for' 表示解決方案的針對對象",
+      "difficulty": "intermediate",
+      "scenario": "client communication",
+      "alternatives": {
+        "in": "錯誤：in不表示解決對象",
+        "on": "錯誤：on用於主題",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示工具",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "target"
+    },
+    {
+      "id": "for_015",
+      "sentence": "He is known ___ his innovative ideas.",
+      "answer": "for",
+      "explanation": "'known for' 表示原因或特點",
+      "difficulty": "intermediate",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in不表示原因",
+        "on": "錯誤：on用於依據",
+        "at": "錯誤：at用於地點",
+        "with": "錯誤：with表示伴隨",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "purpose"
+    }
+  ],
+  "commonMistakes": [
+    "混淆 'responsible for' 和 'responsible to'：for表示責任內容，to表示向誰負責",
+    "時間用法錯誤：for表示期間長度，since表示起始時間",
+    "目的表達錯誤：work for company，不是 work to company",
+    "申請用法錯誤：apply for job，不是 apply to job"
+  ]
+}

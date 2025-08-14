@@ -1,0 +1,259 @@
+{
+  "preposition": "at",
+  "title": "介系詞 AT 用法指南",
+  "description": "AT 用於表示在具體地點、時間點、或在某種狀態下。",
+  "rules": [
+    "表示具體地點：at the office, at home, at the station",
+    "表示具體時間點：at 9:00, at noon, at midnight",
+    "表示在某種狀態：at work, at rest, at peace",
+    "表示技能水平：good at, skilled at, expert at"
+  ],
+  "examples": [
+    {
+      "id": "at_001",
+      "sentence": "I'm really good ___ problem solving.",
+      "answer": "at",
+      "explanation": "'good at' 是固定搭配，表示擅長某事",
+      "difficulty": "beginner",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：in用於領域內",
+        "on": "錯誤：on用於表面或主題",
+        "with": "錯誤：with表示使用工具",
+        "for": "錯誤：for表示目的",
+        "by": "錯誤：by表示方式"
+      },
+      "category": "skill_level"
+    },
+    {
+      "id": "at_002",
+      "sentence": "I arrived ___ the office at 8:30 this morning.",
+      "answer": "at",
+      "explanation": "表示具體地點，使用'at the office'",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in the office 表示在辦公室內，而非到達",
+        "on": "錯誤：on the office 不自然",
+        "with": "錯誤：with the office 無意義",
+        "for": "錯誤：for the office 表示目的，不是地點",
+        "by": "錯誤：by the office 表示經過"
+      },
+      "category": "location"
+    },
+    {
+      "id": "at_003",
+      "sentence": "Let's meet ___ noon to finalize the report.",
+      "answer": "at",
+      "explanation": "at用於具體時間點，如noon",
+      "difficulty": "beginner",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in noon 不正確，應用at",
+        "on": "錯誤：on noon 不正確",
+        "with": "錯誤：with noon 無意義",
+        "for": "錯誤：for noon 無意義",
+        "by": "錯誤：by noon 表示截止時間"
+      },
+      "category": "time_point"
+    },
+    {
+      "id": "at_004",
+      "sentence": "He is currently ___ work and cannot take your call.",
+      "answer": "at",
+      "explanation": "'at work' 表示在工作狀態中",
+      "difficulty": "beginner",
+      "scenario": "customer_communication",
+      "alternatives": {
+        "in": "錯誤：in work 不自然",
+        "on": "錯誤：on work 不正確",
+        "with": "錯誤：with work 無意義",
+        "for": "錯誤：for work 表示目的",
+        "by": "錯誤：by work 無意義"
+      },
+      "category": "state"
+    },
+    {
+      "id": "at_005",
+      "sentence": "She excels ___ negotiating with clients.",
+      "answer": "at",
+      "explanation": "excels at + 動名詞，表示擅長",
+      "difficulty": "beginner",
+      "scenario": "customer_communication",
+      "alternatives": {
+        "in": "錯誤：in negotiating 不常用於此搭配",
+        "on": "錯誤：on negotiating 不正確",
+        "with": "錯誤：with negotiating 無意義",
+        "for": "錯誤：for negotiating 無意義",
+        "by": "錯誤：by negotiating 表示方式"
+      },
+      "category": "skill_level"
+    },
+    {
+      "id": "at_006",
+      "sentence": "The CEO will speak ___ the annual conference.",
+      "answer": "at",
+      "explanation": "at the conference 表示在特定活動上",
+      "difficulty": "intermediate",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in the conference 表示在內部，不適用公開活動",
+        "on": "錯誤：on the conference 不正確",
+        "with": "錯誤：with the conference 無意義",
+        "for": "錯誤：for the conference 表示目的",
+        "by": "錯誤：by the conference 表示靠近"
+      },
+      "category": "event"
+    },
+    {
+      "id": "at_007",
+      "sentence": "We need to be ___ our best during the client visit.",
+      "answer": "at",
+      "explanation": "at our best 表示處於最佳狀態",
+      "difficulty": "intermediate",
+      "scenario": "customer_communication",
+      "alternatives": {
+        "in": "錯誤：in our best 不自然",
+        "on": "錯誤：on our best 不正確",
+        "with": "錯誤：with our best 不自然",
+        "for": "錯誤：for our best 無意義",
+        "by": "錯誤：by our best 無意義"
+      },
+      "category": "state"
+    },
+    {
+      "id": "at_008",
+      "sentence": "She looked directly ___ me when asking the question.",
+      "answer": "at",
+      "explanation": "look at 表示看著某人或物",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：look in 表示往內看",
+        "on": "錯誤：look on 表示旁觀",
+        "with": "錯誤：look with 無意義",
+        "for": "錯誤：look for 表示尋找",
+        "by": "錯誤：look by 無意義"
+      },
+      "category": "action"
+    },
+    {
+      "id": "at_009",
+      "sentence": "Please be ___ the reception desk by 10:00.",
+      "answer": "at",
+      "explanation": "at the reception desk 表示具體地點",
+      "difficulty": "intermediate",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in the reception desk 表示在裡面，不正確",
+        "on": "錯誤：on the reception desk 表示在桌面上",
+        "with": "錯誤：with the reception desk 無意義",
+        "for": "錯誤：for the reception desk 表示目的",
+        "by": "錯誤：by the reception desk 表示在附近"
+      },
+      "category": "location"
+    },
+    {
+      "id": "at_010",
+      "sentence": "He was surprised ___ the sudden announcement.",
+      "answer": "at",
+      "explanation": "surprised at 表示對某事感到驚訝",
+      "difficulty": "intermediate",
+      "scenario": "teamwork",
+      "alternatives": {
+        "in": "錯誤：surprised in 不正確",
+        "on": "錯誤：surprised on 不正確",
+        "with": "錯誤：surprised with 表示因工具或手段驚訝，不常用",
+        "for": "錯誤：surprised for 無意義",
+        "by": "錯誤：surprised by 表示由...引起，雖接近但語感不同"
+      },
+      "category": "emotion"
+    },
+    {
+      "id": "at_011",
+      "sentence": "We will start the training ___ exactly 9:00 AM.",
+      "answer": "at",
+      "explanation": "at用於精確時間點",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：in 9:00 不正確",
+        "on": "錯誤：on 9:00 不正確",
+        "with": "錯誤：with 9:00 無意義",
+        "for": "錯誤：for 9:00 無意義",
+        "by": "錯誤：by 9:00 表示最遲於該時間"
+      },
+      "category": "time_point"
+    },
+    {
+      "id": "at_012",
+      "sentence": "He glanced ___ the report before the meeting started.",
+      "answer": "at",
+      "explanation": "glance at 表示快速看一眼",
+      "difficulty": "advanced",
+      "scenario": "meeting",
+      "alternatives": {
+        "in": "錯誤：glance in 表示往裡面看",
+        "on": "錯誤：glance on 不正確",
+        "with": "錯誤：glance with 無意義",
+        "for": "錯誤：glance for 表示尋找",
+        "by": "錯誤：glance by 無意義"
+      },
+      "category": "action"
+    },
+    {
+      "id": "at_013",
+      "sentence": "She is particularly skilled ___ data analysis.",
+      "answer": "at",
+      "explanation": "skilled at + 名詞/動名詞",
+      "difficulty": "advanced",
+      "scenario": "interview",
+      "alternatives": {
+        "in": "錯誤：skilled in 亦可用，但at更強調動作能力",
+        "on": "錯誤：skilled on 不正確",
+        "with": "錯誤：skilled with 表示熟悉工具",
+        "for": "錯誤：skilled for 無意義",
+        "by": "錯誤：skilled by 無意義"
+      },
+      "category": "skill_level"
+    },
+    {
+      "id": "at_014",
+      "sentence": "The negotiation is ___ a critical stage now.",
+      "answer": "at",
+      "explanation": "at a stage 表示處於某階段",
+      "difficulty": "advanced",
+      "scenario": "customer_communication",
+      "alternatives": {
+        "in": "錯誤：in a stage 不正確",
+        "on": "錯誤：on a stage 表示在舞台上",
+        "with": "錯誤：with a stage 無意義",
+        "for": "錯誤：for a stage 無意義",
+        "by": "錯誤：by a stage 無意義"
+      },
+      "category": "state"
+    },
+    {
+      "id": "at_015",
+      "sentence": "She spoke ___ length about the project challenges.",
+      "answer": "at",
+      "explanation": "at length 表示詳盡地",
+      "difficulty": "advanced",
+      "scenario": "presentation",
+      "alternatives": {
+        "in": "錯誤：in length 不正確",
+        "on": "錯誤：on length 無意義",
+        "with": "錯誤：with length 無意義",
+        "for": "錯誤：for length 無意義",
+        "by": "錯誤：by length 無意義"
+      },
+      "category": "expression"
+    }
+  ],
+  "commonMistakes": [
+    "混淆 'at' 和 'in' 的地點用法：at用於具體地點，in用於範圍內",
+    "時間表達錯誤：at用於具體時間點，in用於時間段",
+    "技能表達錯誤：good at doing something, 而非 good in",
+    "狀態用法錯誤：at work表示在工作狀態，不是 in work"
+  ]
+}
